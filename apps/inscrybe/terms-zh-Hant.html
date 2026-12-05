@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-policy-app="inscrybe" data-policy-type="terms" data-policy-langs="en,es,pt,ar,de,fr,tr,it,vi,pl,nl,ja,ko,id,ru,ro,th,zh-Hant" data-back-to-top="回到頂端">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function() {
+ const q = new URLSearchParams(location.search);
+ const routes = {"en": "terms.html", "es": "terms-es.html", "pt": "terms-pt.html", "ar": "terms-ar.html", "de": "terms-de.html", "fr": "terms-fr.html", "tr": "terms-tr.html", "it": "terms-it.html", "vi": "terms-vi.html", "pl": "terms-pl.html", "nl": "terms-nl.html", "ja": "terms-ja.html", "ko": "terms-ko.html", "id": "terms-id.html", "ru": "terms-ru.html", "ro": "terms-ro.html", "th": "terms-th.html", "zh-hant": "terms-zh-Hant.html"};
+ const requested = (q.get('lang') || '').toLowerCase().replace('_', '-');
+ if (requested) {
+  const target = routes[requested] || routes[requested.split('-')[0]] || routes.en;
+  const here = location.pathname.slice(location.pathname.lastIndexOf('/') + 1);
+  if (target !== here) { q.delete('lang'); location.replace(target + (q.toString() ? '?' + q.toString() : '') + location.hash); return; }
+ }
+ const theme = q.get('theme');
+ if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+})();
+</script>
+<title>服務條款 · Inscrybe</title>
+<meta name="description" content="Inscrybe的服務條款。Believe PR。">
+<link rel="canonical" href="https://armandojimenez.dev/apps/inscrybe/terms-zh-Hant.html">
+<link rel="alternate" hreflang="en" href="https://armandojimenez.dev/apps/inscrybe/terms.html">
+<link rel="alternate" hreflang="es" href="https://armandojimenez.dev/apps/inscrybe/terms-es.html">
+<link rel="alternate" hreflang="pt" href="https://armandojimenez.dev/apps/inscrybe/terms-pt.html">
+<link rel="alternate" hreflang="ar" href="https://armandojimenez.dev/apps/inscrybe/terms-ar.html">
+<link rel="alternate" hreflang="de" href="https://armandojimenez.dev/apps/inscrybe/terms-de.html">
+<link rel="alternate" hreflang="fr" href="https://armandojimenez.dev/apps/inscrybe/terms-fr.html">
+<link rel="alternate" hreflang="tr" href="https://armandojimenez.dev/apps/inscrybe/terms-tr.html">
+<link rel="alternate" hreflang="it" href="https://armandojimenez.dev/apps/inscrybe/terms-it.html">
+<link rel="alternate" hreflang="vi" href="https://armandojimenez.dev/apps/inscrybe/terms-vi.html">
+<link rel="alternate" hreflang="pl" href="https://armandojimenez.dev/apps/inscrybe/terms-pl.html">
+<link rel="alternate" hreflang="nl" href="https://armandojimenez.dev/apps/inscrybe/terms-nl.html">
+<link rel="alternate" hreflang="ja" href="https://armandojimenez.dev/apps/inscrybe/terms-ja.html">
+<link rel="alternate" hreflang="ko" href="https://armandojimenez.dev/apps/inscrybe/terms-ko.html">
+<link rel="alternate" hreflang="id" href="https://armandojimenez.dev/apps/inscrybe/terms-id.html">
+<link rel="alternate" hreflang="ru" href="https://armandojimenez.dev/apps/inscrybe/terms-ru.html">
+<link rel="alternate" hreflang="ro" href="https://armandojimenez.dev/apps/inscrybe/terms-ro.html">
+<link rel="alternate" hreflang="th" href="https://armandojimenez.dev/apps/inscrybe/terms-th.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://armandojimenez.dev/apps/inscrybe/terms-zh-Hant.html">
+<link rel="alternate" hreflang="x-default" href="https://armandojimenez.dev/apps/inscrybe/terms.html">
+<link rel="stylesheet" href="../../css/policy-styles.css"><link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<a class="skip-link" href="#policy">跳到內容</a>
+<div class="language-switcher" id="languageSwitcher"><label class="sr-only" for="policyLanguage">語言</label><select id="policyLanguage" class="lang-select"><option value="terms.html" lang="en">English</option><option value="terms-es.html" lang="es">Español</option><option value="terms-pt.html" lang="pt">Português</option><option value="terms-ar.html" lang="ar">العربية</option><option value="terms-de.html" lang="de">Deutsch</option><option value="terms-fr.html" lang="fr">Français</option><option value="terms-tr.html" lang="tr">Türkçe</option><option value="terms-it.html" lang="it">Italiano</option><option value="terms-vi.html" lang="vi">Tiếng Việt</option><option value="terms-pl.html" lang="pl">Polski</option><option value="terms-nl.html" lang="nl">Nederlands</option><option value="terms-ja.html" lang="ja">日本語</option><option value="terms-ko.html" lang="ko">한국어</option><option value="terms-id.html" lang="id">Bahasa Indonesia</option><option value="terms-ru.html" lang="ru">Русский</option><option value="terms-ro.html" lang="ro">Română</option><option value="terms-th.html" lang="th">ไทย</option><option value="terms-zh-Hant.html" lang="zh-Hant" selected>繁體中文</option></select></div>
+<noscript><nav class="no-script-language"><a href="terms.html" lang="en">English</a> · <a href="terms-es.html" lang="es">Español</a> · <a href="terms-pt.html" lang="pt">Português</a> · <a href="terms-ar.html" lang="ar">العربية</a> · <a href="terms-de.html" lang="de">Deutsch</a> · <a href="terms-fr.html" lang="fr">Français</a> · <a href="terms-tr.html" lang="tr">Türkçe</a> · <a href="terms-it.html" lang="it">Italiano</a> · <a href="terms-vi.html" lang="vi">Tiếng Việt</a> · <a href="terms-pl.html" lang="pl">Polski</a> · <a href="terms-nl.html" lang="nl">Nederlands</a> · <a href="terms-ja.html" lang="ja">日本語</a> · <a href="terms-ko.html" lang="ko">한국어</a> · <a href="terms-id.html" lang="id">Bahasa Indonesia</a> · <a href="terms-ru.html" lang="ru">Русский</a> · <a href="terms-ro.html" lang="ro">Română</a> · <a href="terms-th.html" lang="th">ไทย</a></nav></noscript>
+<button type="button" class="theme-toggle" id="themeToggle" aria-label="切換淺色或深色模式">
+<svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+<svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 15A8 8 0 0 1 9 4a8 8 0 1 0 11 11Z"/></svg>
+</button>
+<div class="container">
+<header class="policy-header"><div class="app-badge"><div class="badge-icon"><img src="app-icon.png" alt="" width="64" height="64"></div><div class="badge-text"><div class="badge-title">Inscrybe</div><div class="badge-subtitle">你的音訊，你的創作。</div></div></div><h1 class="policy-title">服務條款</h1><div class="policy-meta"><span>生效並更新於2026年11月20日</span></div></header>
+<div class="content-wrapper"><aside class="table-of-contents"><h2 class="toc-title">目錄</h2><ul class="toc-list"><li><a href="#agreement">協議與使用資格</a></li><li><a href="#service">Inscrybe提供的內容</a></li><li><a href="#copyright">你的檔案、下載內容與著作權</a></li><li><a href="#ownership">所有權、App授權與內建素材</a></li><li><a href="#safety">聆聽、視覺效果與不承諾任何結果</a></li><li><a href="#purchases">Inscrybe Deep與購買項目</a></li><li><a href="#third-parties">其他服務、備份與可用性</a></li><li><a href="#conduct">可接受的使用方式與侵權通報</a></li><li><a href="#warranties">保證與責任</a></li><li><a href="#liability">責任限制與第三方索賠</a></li><li><a href="#ending">終止使用與變更</a></li><li><a href="#law">準據法、商店與聯絡方式</a></li></ul></aside><main class="policy-content" id="policy" tabindex="-1"><section id="agreement" class="policy-section"><h2>1. 協議與使用資格</h2><p>本條款規範你對Inscrybe的使用。Inscrybe由Believe PR提供，Believe PR為Armando Jimenez在波多黎各所有（「我們」）。使用本App，即表示你在適用法律允許成立具拘束力協議的範圍內同意本條款。如果你不同意，請停止使用。你可以透過<a href="mailto:inscrybe@armandojimenez.dev">inscrybe@armandojimenez.dev</a>聯絡我們。</p><p>Inscrybe是一款適合一般大眾的音訊工具。你必須具備訂立本協議的法定能力；如有需要，則須在父母或法定監護人的許可與監督下使用本App。你所在地法律規定的任何最低年齡、同意規則或其他限制仍然適用。商店的分級說明的是App的內容，並不保證你輸入的檔案適當。</p></section>
+<section id="service" class="policy-section"><h2>2. Inscrybe提供的內容</h2><p>Inscrybe讓你輸入並播放音訊、整理資料庫、混合圖層、錄製聲音、使用系統語音將文字轉為語音、使用內建的肯定句與聲音，以及建立音訊或視覺輸出內容。功能取決於你的版本、裝置、權限、可用的服務，部分功能還需要Inscrybe Deep訂閱。在Apple裝置上，iCloud同步為選用功能。</p><p>Inscrybe是創作與播放工具，不是音樂串流服務、公開內容市集或權利授權取得服務。它不會代管使用者錄音的公開動態。某項功能在技術上能夠讀取、下載、轉換或輸出檔案，並不代表你已獲准這麼做。</p></section>
+<section id="copyright" class="policy-section"><h2>3. 你的檔案、下載內容與著作權</h2><div class="highlight-box"><p><strong>你須負責確保自己擁有內容及其預定用途所需的權利。</strong>這包括你使用Inscrybe下載、輸入、錄製、貼上、混合、轉換、與影片同步、輸出、發布、營利或分享的一切內容。</p></div><ul><li>請使用你擁有的素材、已獲准使用的素材，或可依適用授權或法定例外合法使用的素材。請遵守姓名標示、非商業性、相同方式分享及其他相關條件。</li><li>音樂可能涉及錄音，以及其所依據的作曲或歌詞各自獨立的權利。照片、美術作品、影片、腳本、肯定句與錄製的聲音都可能附有各自的權利。</li><li>購買歌曲、付費訂閱串流服務、找到下載連結、標示出處、只保留簡短片段，或稱某作品為「subliminal」，本身都不構成對重複使用、改作、散布或商業發行的授權。</li><li>混合、遮蔽、循環、改變速度或音高、轉換格式、製作超音波版本或加入肯定句，都不會使著作權消失，也不會自動使該使用合法。</li><li>請勿繞過DRM、付費牆或存取限制，請勿違反提供者的適用條款擷取或下載內容，也請勿使用Inscrybe侵害著作權或其他權利。直接檔案輸入功能並非擷取串流服務素材的授權。</li><li>錄製他人，以及使用他人的聲音、姓名、肖像或個人資訊時，請取得所需的同意。請勿冒充他人或騷擾他人，也請勿在未經許可的情況下發布私密或私人的內容。</li></ul><p>我們不會挑選、授權或背書你所輸入的內容，也不會查證其合法性。你須為自己的選擇及由此產生的使用方式負責。在法律允許的範圍內，Believe PR與Armando Jimenez不對因你提供的內容或你對其所做的使用而產生的侵權或其他違法行為負責。這並不排除法律加諸於我們的義務或責任。</p><p>如果你不確定某項使用是否獲准，請在繼續之前取得許可或適當的諮詢。Inscrybe不會判斷你的使用是否符合合理使用或其他例外。</p></section>
+<section id="ownership" class="policy-section"><h2>4. 所有權、App授權與內建素材</h2><p>你對自己的原創錄音、腳本及其他內容原有的權利，仍由你保留。Inscrybe不會取得這些內容的所有權。輸出混音並不會使你取得其中第三方素材的所有權。處理與選用的同步需要執行你所要求功能所必需的權限；本條款並未賦予我們發布你私人創作的一般性權利。</p><p>我們授予你有限、非專屬的權利，讓你在你擁有或控制的相容Apple或Android裝置上使用Inscrybe，但須遵守本條款，以及你取得本App的商店（Apple的App Store或Google Play）的使用規則。本App、品牌與內建素材仍屬於我們或其各自的授權人。請勿重新散布或販售本App，也請勿擷取其內建資料庫，作為競爭性的聲音或肯定句集合。「致謝」中所列的適用開放原始碼授權，保有其各自的條款與權利。</p><p>內建素材僅供透過本App支援的功能使用，並須遵守任何已標明的授權限制。我們不會授予我們未持有的權利。若要對外發布或進行商業散布，請查證每個元素的權利，包括第三方照片與系統產生的語音。Unsplash的圖片仍受<a href="https://unsplash.com/license">Unsplash授權</a>與<a href="https://unsplash.com/terms">條款</a>約束。Apple語音與軟體的授權，或你Android裝置語音引擎的授權，可能會限制所產生語音的使用；「輸出」按鈕並非商業語音授權。</p></section>
+<section id="safety" class="policy-section"><h2>5. 聆聽、視覺效果與不承諾任何結果</h2><p>Inscrybe不是醫療器材、治療方式或專業健康服務。肯定句、subliminal音訊、雙耳節拍聲音與視覺效果，是作為創作與個人使用的工具提供。我們不承諾潛意識的改變、療癒、身體變化、財富、感情關係、顯化的結果，或任何其他結果。請勿以本App取代專業照護或處方治療。</p><p>請使用舒適的音量，並適時休息。即使聲音似乎聽不見，增強、疊加或高頻的音訊仍可能很大聲。請勿為了嘗試聽到超音波圖層而調高音量。如果感到不適，請停止。請勿以會妨礙安全駕駛、操作機械或察覺周遭環境的方式，使用令人分心的視覺效果、助眠類的內容或耳機。閃爍的視覺效果可能影響光敏感者；請留意App的警告，並在適當時選擇不閃爍的選項。</p><p>請檢查你播放或分享的內容。未經他人知情與適當同意，請勿讓他人接觸隱藏的訊息、錄音或可能有害的內容。</p></section>
+<section id="purchases" class="policy-section"><h2>6. Inscrybe Deep與購買項目</h2><p>Inscrybe可免費下載。Inscrybe Deep是選用的自動續訂訂閱，分為按月或按年，可解鎖其購買畫面上所顯示的功能。價格依國家或地區訂定，並在你確認之前，由App顯示來自App Store或Google Play、以你的貨幣計價的金額。年度方案對符合資格的人提供免費試用；適用時，購買畫面會註明。</p><p>款項會在你確認購買時，或免費試用結束時，向你的Apple帳號收取，或在Google Play上向你的Google帳號的付款方式收取。在App Store上，訂閱會以相同期間、當時有效的價格自動續訂，除非在目前期間結束前至少24小時關閉自動續訂；續訂費用會在期間結束前的24小時內收取。在Google Play上，訂閱會以相同期間、當時有效的價格續訂，除非你在續訂日期之前取消。你可以在Apple帳號的「訂閱」設定或Google Play的「付款與訂閱」中管理或取消訂閱，也可以使用Inscrybe「設定」中的「管理訂閱」。取消後會停止下一次續訂，而你可以使用到已付費期間結束為止。在免費試用結束前取消（在App Store上，須至少提前24小時），就不會被收費。免費試用中任何未使用的部分，會在你購買訂閱時結束。刪除App或其資料並不會取消訂閱。</p><p>在App Store上可使用「家人共享」：家人共享組織者的訂閱可透過Apple與最多五位家庭成員共享。Google Play不會與家人共享訂閱。在「設定」中使用「回復購買項目」，可在新裝置上或重新安裝後，以相同的Apple帳號或Google帳號回復訂閱。</p><p>訂閱結束時，你所製作的內容都不會被刪除。訂閱的功能會鎖定，直到你再次訂閱為止：工作室專案會保留，可以刪除但無法開啟；混音可以播放但無法編輯；在Apple裝置上，iCloud同步會停在中斷的地方；主題則會顯示你的免費選擇。你偽裝或隱藏的內容會維持原狀。</p><p>Apple或Google Play依其規則與適用的消費者法律處理帳務與退款申請。請參閱<a href="https://reportaproblem.apple.com">Apple的退款申請服務</a>或<a href="https://support.google.com/googleplay/answer/2479637">Google Play的退款說明</a>。我們不會限制強制性的退款權、解除契約權或其他消費者權利。價格、方案與所含功能可能變更；對有效訂閱的價格變更，須遵循商店的規則，包括其所要求的任何同意。</p></section>
+<section id="third-parties" class="policy-section"><h2>7. 其他服務、備份與可用性</h2><p>Apple與Google的服務、iCloud、Google Play、Unsplash、檔案代管服務，以及你分享至的App，各有其自己的條款。你須負責遵守適用於你使用情形的條款。我們無法控制它們的可用性、內容、儲存空間限制或決定。我們可能變更或停止提供功能，但須遵守法律所規定的通知、退款及其他義務。</p><p>請為重要內容保留獨立的備份。同步、轉換、輸出、復原與計時器可能因裝置、網路、儲存空間或作業系統的狀況而失敗或中斷。刪除原始檔案之前，請先確認重要的輸出內容。我們不保證永久儲存、不中斷的背景播放、特定語音的可用性，或遺失的PIN、復原碼或檔案能夠復原。</p><p>App鎖定、低調模式與已隱藏是具有App中所述限制的隱私便利功能。它們不保證能對能夠存取你的裝置、雲端帳號、備份或共享拷貝的人保密。資料處理方式請見<a href="privacy-policy-zh-Hant.html">隱私權政策</a>。</p></section>
+<section id="conduct" class="policy-section"><h2>8. 可接受的使用方式與侵權通報</h2><p>請勿以非法方式使用Inscrybe、干擾服務或安全性、散布惡意軟體、侵害權利、製作具辱虐性或欺騙性的內容，或剝削他人。除非適用法律或開放原始碼授權明確允許，否則請勿進行逆向工程或規避技術限制。</p><p>如果懷疑涉及我們所提供內容的侵權，請通報至<a href="mailto:inscrybe@armandojimenez.dev">inscrybe@armandojimenez.dev</a>。請指明受保護的作品、涉嫌侵權的內容及其位置、你的聯絡資料，以及你主張的依據。我們會調查通知，並在適當時採取行動。我們不宣稱會監控私人資料庫，也不宣稱能夠從他人的裝置或第三方服務中移除內容。對於對外發布的內容，也請聯絡負責的代管方。</p></section>
+<section id="warranties" class="policy-section"><h2>9. 保證與責任</h2><p>在法律允許的範圍內，Inscrybe以「現狀」及「依當時可用狀態」提供，不附帶任何關於適銷性、特定用途適用性、使用者提供內容不侵權、無錯誤運作或特定結果的額外承諾。你自行選擇所使用的檔案、設定、聆聽音量與目的地。我們無法保證由你或第三方提供的內容之安全性、正確性或合法性。</p><p>這些陳述並不排除法定保證、我們的明確承諾，或依法無法排除的義務。</p></section>
+<section id="liability" class="policy-section"><h2>10. 責任限制與第三方索賠</h2><p>在適用法律允許的範圍內，對於因你使用或無法使用本App、第三方服務故障，或使用者所提供內容遭非法使用而產生的間接或衍生損失、利潤損失或內容損失，我們概不負責。在金額上限合法的情況下，我們因本App所產生的總責任，以US$100或你在引發索賠事件之前十二個月內為Inscrybe所支付的金額中較高者為限。</p><p><strong>這些排除與上限不適用於詐欺、故意不當行為、重大過失、因我們的過失造成的死亡或人身傷害，或依法無法排除或限制的任何其他責任或消費者權利。</strong>當地法律可能賦予你其他的救濟方式。</p><p>在法律允許的範圍內，對於因你的非法使用、你侵害他人權利，或你重大違反本條款而造成的合理第三方索賠、損害與費用（包括合理的法律費用），你同意向Believe PR與Armando Jimenez補償。這僅在可歸因於你的行為、而非我們的過錯的範圍內適用。我們會在合理的時間內及時通知你，並讓你有機會參與抗辯；未經你的合理同意，我們不會接受對你施加義務的和解。若消費者法律禁止補償，本條款不會課予補償責任。</p></section>
+<section id="ending" class="policy-section"><h2>11. 終止使用與變更</h2><p>你可以隨時停止使用Inscrybe。刪除本機或雲端內容之前，請先輸出你需要的內容。刪除App並不會取消有效的訂閱，也不會清除他人持有的拷貝。若發生重大違約，我們可以終止App授權，但須遵守適用的通知與補正要求。我們不主張擁有遠端清除你本機資料庫的一般性權利。</p><p>我們可能隨著App的變動而修訂本條款。上方的日期用於識別版本。重大變更會依法律要求提供通知及任何同意的機會；這些變更不會追溯剝奪已取得的權利。所有權、已產生的付款義務，以及可執行的責任與爭議條款，在終止後仍然有效。</p></section>
+<section id="law" class="policy-section"><h2>12. 準據法、商店與聯絡方式</h2><p>本條款以波多黎各法律為準據法，但你仍保有強制性的保護，以及在你慣常居住地法律所規定的法院提起索賠的權利。並無任何內容要求仲裁，或使你放棄依法無法放棄的權利。如果發生問題，請先聯絡我們，讓我們嘗試解決。</p><p>你取得與使用本App，也須遵守Apple適用的商店條款，以及適用時的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple標準終端使用者授權合約</a>。本條款是該授權的補充，並非意在取代。Apple不是Inscrybe支援服務的提供者，也不是這些額外條款的一方。此處的任何內容都不會移除Apple依其適用協議所享有的權利。如果你是從Google Play取得Inscrybe，你取得與使用本App也須遵守<a href="https://play.google.com/about/play-terms/">Google Play服務條款</a>；Google不是本條款的一方，也不提供Inscrybe的支援服務。</p><p>如果某項條款無法執行，其餘條款在合法的範圍內仍然適用。未執行某項條款並不構成放棄。本條款提供多種語言版本；若有任何不一致，強制性的當地語言與消費者保護規定優先。</p><div class="contact-card"><h3>Believe PR</h3><p>Armando Jimenez · 波多黎各</p><p>支援、法律通知與著作權相關事項：<a href="mailto:inscrybe@armandojimenez.dev">inscrybe@armandojimenez.dev</a></p></div></section></main></div></div>
+<footer class="policy-footer"><div class="container"><p>© 2026 Believe PR。保留一切權利。</p></div></footer>
+<script src="../../js/policy-scripts.js"></script>
+<script>
+// The language menu and the links keep the chosen appearance
+(function() {
+ const appearance = function() { return document.documentElement.dataset.theme || 'light'; };
+ const menu = document.getElementById('policyLanguage');
+ menu.addEventListener('change', function() {
+  const q = new URLSearchParams(location.search);
+  q.delete('lang');
+  q.set('theme', appearance());
+  location.href = menu.value + '?' + q.toString() + location.hash;
+ });
+ document.querySelectorAll('.policy-content a[href$=".html"]').forEach(function(link) {
+  link.addEventListener('click', function() {
+   const target = new URL(link.href);
+   target.searchParams.set('theme', appearance());
+   link.href = target.href;
+  });
+ });
+})();
+</script>
+</body></html>

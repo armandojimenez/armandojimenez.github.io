@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-policy-app="inscrybe" data-policy-type="privacy" data-policy-langs="en,es,pt,ar,de,fr,tr,it,vi,pl,nl,ja,ko,id,ru,ro,th,zh-Hant" data-back-to-top="回到頂端">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function() {
+ const q = new URLSearchParams(location.search);
+ const routes = {"en": "privacy-policy.html", "es": "privacy-policy-es.html", "pt": "privacy-policy-pt.html", "ar": "privacy-policy-ar.html", "de": "privacy-policy-de.html", "fr": "privacy-policy-fr.html", "tr": "privacy-policy-tr.html", "it": "privacy-policy-it.html", "vi": "privacy-policy-vi.html", "pl": "privacy-policy-pl.html", "nl": "privacy-policy-nl.html", "ja": "privacy-policy-ja.html", "ko": "privacy-policy-ko.html", "id": "privacy-policy-id.html", "ru": "privacy-policy-ru.html", "ro": "privacy-policy-ro.html", "th": "privacy-policy-th.html", "zh-hant": "privacy-policy-zh-Hant.html"};
+ const requested = (q.get('lang') || '').toLowerCase().replace('_', '-');
+ if (requested) {
+  const target = routes[requested] || routes[requested.split('-')[0]] || routes.en;
+  const here = location.pathname.slice(location.pathname.lastIndexOf('/') + 1);
+  if (target !== here) { q.delete('lang'); location.replace(target + (q.toString() ? '?' + q.toString() : '') + location.hash); return; }
+ }
+ const theme = q.get('theme');
+ if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+})();
+</script>
+<title>隱私權政策 · Inscrybe</title>
+<meta name="description" content="Inscrybe的隱私權政策。Believe PR。">
+<link rel="canonical" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-zh-Hant.html">
+<link rel="alternate" hreflang="en" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy.html">
+<link rel="alternate" hreflang="es" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-es.html">
+<link rel="alternate" hreflang="pt" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-pt.html">
+<link rel="alternate" hreflang="ar" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-ar.html">
+<link rel="alternate" hreflang="de" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-de.html">
+<link rel="alternate" hreflang="fr" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-fr.html">
+<link rel="alternate" hreflang="tr" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-tr.html">
+<link rel="alternate" hreflang="it" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-it.html">
+<link rel="alternate" hreflang="vi" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-vi.html">
+<link rel="alternate" hreflang="pl" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-pl.html">
+<link rel="alternate" hreflang="nl" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-nl.html">
+<link rel="alternate" hreflang="ja" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-ja.html">
+<link rel="alternate" hreflang="ko" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-ko.html">
+<link rel="alternate" hreflang="id" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-id.html">
+<link rel="alternate" hreflang="ru" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-ru.html">
+<link rel="alternate" hreflang="ro" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-ro.html">
+<link rel="alternate" hreflang="th" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-th.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy-zh-Hant.html">
+<link rel="alternate" hreflang="x-default" href="https://armandojimenez.dev/apps/inscrybe/privacy-policy.html">
+<link rel="stylesheet" href="../../css/policy-styles.css"><link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<a class="skip-link" href="#policy">跳至內容</a>
+<div class="language-switcher" id="languageSwitcher"><label class="sr-only" for="policyLanguage">語言</label><select id="policyLanguage" class="lang-select"><option value="privacy-policy.html" lang="en">English</option><option value="privacy-policy-es.html" lang="es">Español</option><option value="privacy-policy-pt.html" lang="pt">Português</option><option value="privacy-policy-ar.html" lang="ar">العربية</option><option value="privacy-policy-de.html" lang="de">Deutsch</option><option value="privacy-policy-fr.html" lang="fr">Français</option><option value="privacy-policy-tr.html" lang="tr">Türkçe</option><option value="privacy-policy-it.html" lang="it">Italiano</option><option value="privacy-policy-vi.html" lang="vi">Tiếng Việt</option><option value="privacy-policy-pl.html" lang="pl">Polski</option><option value="privacy-policy-nl.html" lang="nl">Nederlands</option><option value="privacy-policy-ja.html" lang="ja">日本語</option><option value="privacy-policy-ko.html" lang="ko">한국어</option><option value="privacy-policy-id.html" lang="id">Bahasa Indonesia</option><option value="privacy-policy-ru.html" lang="ru">Русский</option><option value="privacy-policy-ro.html" lang="ro">Română</option><option value="privacy-policy-th.html" lang="th">ไทย</option><option value="privacy-policy-zh-Hant.html" lang="zh-Hant" selected>繁體中文</option></select></div>
+<noscript><nav class="no-script-language"><a href="privacy-policy.html" lang="en">English</a> · <a href="privacy-policy-es.html" lang="es">Español</a> · <a href="privacy-policy-pt.html" lang="pt">Português</a> · <a href="privacy-policy-ar.html" lang="ar">العربية</a> · <a href="privacy-policy-de.html" lang="de">Deutsch</a> · <a href="privacy-policy-fr.html" lang="fr">Français</a> · <a href="privacy-policy-tr.html" lang="tr">Türkçe</a> · <a href="privacy-policy-it.html" lang="it">Italiano</a> · <a href="privacy-policy-vi.html" lang="vi">Tiếng Việt</a> · <a href="privacy-policy-pl.html" lang="pl">Polski</a> · <a href="privacy-policy-nl.html" lang="nl">Nederlands</a> · <a href="privacy-policy-ja.html" lang="ja">日本語</a> · <a href="privacy-policy-ko.html" lang="ko">한국어</a> · <a href="privacy-policy-id.html" lang="id">Bahasa Indonesia</a> · <a href="privacy-policy-ru.html" lang="ru">Русский</a> · <a href="privacy-policy-ro.html" lang="ro">Română</a> · <a href="privacy-policy-th.html" lang="th">ไทย</a></nav></noscript>
+<button type="button" class="theme-toggle" id="themeToggle" aria-label="切換淺色或深色模式">
+<svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+<svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 15A8 8 0 0 1 9 4a8 8 0 1 0 11 11Z"/></svg>
+</button>
+<div class="container">
+<header class="policy-header"><div class="app-badge"><div class="badge-icon"><img src="app-icon.png" alt="" width="64" height="64"></div><div class="badge-text"><div class="badge-title">Inscrybe</div><div class="badge-subtitle">你的音訊，你的創作。</div></div></div><h1 class="policy-title">隱私權政策</h1><div class="policy-meta"><span>自2026年11月20日起生效並更新</span></div></header>
+<div class="content-wrapper"><aside class="table-of-contents"><h2 class="toc-title">目錄</h2><ul class="toc-list"><li><a href="#introduction">關於本政策</a></li><li><a href="#your-content">內容與裝置權限</a></li><li><a href="#icloud">同步、備份與分享</a></li><li><a href="#diagnostics">無分析資料；當機報告</a></li><li><a href="#external-services">購買項目、照片搜尋、下載及其他服務</a></li><li><a href="#contact-data">支援與法律請求</a></li><li><a href="#retention">儲存、刪除與安全性</a></li><li><a href="#rights">你的選擇與隱私權</a></li><li><a href="#children">一般大眾與兒童</a></li><li><a href="#website">本網頁與國際處理</a></li><li><a href="#changes">更新與聯絡方式</a></li></ul></aside><main class="policy-content" id="policy" tabindex="-1"><section id="introduction" class="policy-section"><h2>1. 關於本政策</h2><p>Inscrybe是由位於波多黎各、擁有者為Armando Jimenez的Believe PR（以下稱「我們」）提供的音訊播放器與創作工作室。本政策說明此App在Apple裝置與Android上（包括其延伸功能、小工具和手錶App）以及本政策網頁所處理的資訊。你可以透過<a href="mailto:inscrybe@armandojimenez.dev">inscrybe@armandojimenez.dev</a>聯絡我們。</p><div class="highlight-box"><p><strong>你的資料庫屬於你。</strong>音訊、錄音、腳本、專案、封面和聆聽記錄都儲存在你的裝置上。如果你在Apple裝置上開啟iCloud同步，部分內容和偏好設定也會存放到你的私人iCloud儲存空間。在Android上沒有同步功能：備份只會存放在你儲存的位置。我們不營運由使用者創作內容組成的公開資料庫，也沒有Inscrybe帳號系統。</p><p>如下所述，部分資訊確實會離開裝置：開啟「分享當機報告」時，若App當機或停止回應，Sentry會收到一份報告；我們的訂閱服務供應商RevenueCat會收到你在App Store或Google Play的購買記錄，讓App得知你是否擁有Inscrybe Deep；Unsplash會收到照片請求；下載供應商會收到檔案請求；收件人會收到你選擇分享的檔案。除此之外，不會收集任何關於你如何使用Inscrybe的資訊。</p></div></section>
+<section id="your-content" class="policy-section"><h2>2. 內容與裝置權限</h2><p>Inscrybe會處理輸入的音訊、影片和封存檔；麥克風錄音；肯定句文字；專案設定；封面圖像；播放列表；喜好項目；聆聽統計資料；以及偏好設定，以提供播放、混音、語音朗讀和輸出功能。這些操作都在裝置上執行。我們不會將你的腳本或錄音傳送給AI生成服務。</p><ul><li><strong>麥克風：</strong>僅在你開始錄音時才會錄音。</li><li><strong>檔案與照片：</strong>由系統選擇器提供你所選取的項目。將影片儲存到「照片」時，會要求加入「照片」的權限。在Android上，封面來自系統照片選擇器，儲存的影片會存放到你的相簿。</li><li><strong>生物辨識與裝置驗證：</strong>由Apple（Face ID、Touch ID）或Android（指紋、臉部或螢幕鎖定）檢查驗證。Inscrybe不會收到你的生物辨識樣板。App鎖定的憑證和復原資訊會使用裝置的鑰匙圈或Android Keystore來保護。</li><li><strong>通知：</strong>排定的提醒和聆聽提示會使用系統通知，即Apple或Android的通知。在Android上，排定的播放只有在Android的「鬧鐘和提醒」設定允許時，才會在確切時間開始。</li><li><strong>系統整合：</strong>在Apple裝置上，小工具、Siri、捷徑、CarPlay、AirPlay和已配對的Apple Watch；在Android上，媒體通知和鎖定畫面、小工具、快速設定、捷徑、Android Auto和已配對的Wear OS手錶，都可以顯示音軌名稱、封面圖像和播放資訊。Wear OS手錶會透過Google的Wearable Data Layer與手機通訊，經由藍牙，或以端對端加密方式透過Google伺服器。這些內容是否顯示，也取決於你的裝置設定。</li></ul><p>你可以在裝置的「設定」中管理權限。拒絕某項權限可能會導致其相關功能無法使用。「低調模式」和「已隱藏」會在支援的畫面中降低可見度；它們不會加密輸出的檔案，也不會讓檔案內容匿名化。</p></section>
+<section id="icloud" class="policy-section"><h2>3. 同步、備份與分享</h2><p>iCloud同步為選用功能。開啟後，Apple的CloudKit、iCloud Drive和鍵值儲存空間會透過你的Apple帳號同步資料庫記錄、聆聽記錄、專案、腳本、媒體、封面圖像和支援的偏好設定。音訊可能會依需求下載。我們不會收到你的Apple帳號密碼，也不會為此同步使用由開發者控制的內容伺服器。Apple的服務條款、帳號設定和儲存空間限制皆適用。iCloud同步僅適用於Apple裝置。在Android上，<strong>備份與還原</strong>會將你的資料庫、專案和設定寫入你所選位置的單一檔案，該位置可以是受該服務條款約束的雲端硬碟；備份不會加密。Android本身的雲端備份不包含Inscrybe的資料；設定新手機期間進行的轉移會拷貝這些資料，但App鎖定的機密資料除外。</p><p>分享、輸出到「檔案」、「照片」、檔案夾或你的相簿，以及將檔案傳送到其他App，都會在Inscrybe之外產生拷貝。專案或輸出內容可能包含個人文字、聲音、封面圖像或中繼資料。分享前請先檢查。中性的檔案名稱或誘餌封面不會移除音訊或影片內部的資訊。收件人和目的地服務會控制他們的拷貝。</p></section>
+<section id="diagnostics" class="policy-section"><h2>4. 無分析資料；當機報告</h2><p><strong>Inscrybe沒有分析資料功能。</strong>它不會記錄或傳送你播放、創作、搜尋或點一下的內容、你聆聽多久，或你使用哪些功能。我們看得到的數據只有下方的當機報告，以及第5節中的購買總數。</p><p><strong>「分享當機報告」預設為開啟。</strong>如果Inscrybe當機或停止回應，下次開啟時會向我們的當機報告供應商Sentry傳送一份報告：問題發生在App程式碼的哪個位置（堆疊追蹤和執行緒資訊）、App的版本和建置版本、裝置型號、當時的iOS或Android版本和記憶體，以及App當時是開啟還是在背景執行。報告不包含你的姓名、你的音軌或播放列表的名稱、你的腳本、備註、搜尋內容或錄音、螢幕截圖，或你螢幕上的內容。Inscrybe不附加任何使用者或裝置識別碼，會在傳送前移除錯誤訊息中引號內的文字、檔案路徑和網址，而且我們的Sentry專案已設定為不儲存IP位址或由其推得的大概位置。</p><p>可在<strong>「設定」>「隱私權」>「分享當機報告」</strong>中關閉。關閉期間，Inscrybe不會記錄當機，並會刪除裝置上等待傳送的報告；關閉並不會清除Sentry已收到的報告。</p><p>我們僅使用當機報告來找出並修正問題。我們不顯示第三方廣告，也不出售個人資訊，並且不會為了跨情境行為廣告而分享個人資訊。</p></section>
+<section id="external-services" class="policy-section"><h2>5. 購買項目、照片搜尋、下載及其他服務</h2><p><strong>Inscrybe Deep。</strong>訂閱是透過Apple的App Store或Google Play購買，由其處理付款；Inscrybe絕不會收到你的姓名、Apple帳號、Google帳號或付款卡詳細資料。App會透過我們的訂閱服務供應商RevenueCat檢查你購買了什麼。當App開啟並檢查你的存取權限，以及當你購買或回復購買項目時，RevenueCat會收到：App為此安裝建立的隨機ID；商店中你的購買記錄（哪個方案、何時開始、續訂或結束、任何免費試用、價格和貨幣、商店所在國家或地區，以及在Google Play上的購買代碼和訂單ID）；App的版本；裝置型號和iOS或Android版本；你偏好的語言；在Apple裝置上，你裝置上此開發者的App所用的Apple供應商識別碼（不是廣告識別碼）；以及你的IP位址（每次連線都會附帶）。App不會向RevenueCat傳送任何姓名、電子郵件或廣告識別碼，也不會傳送任何關於你播放、創作或搜尋內容的資訊。RevenueCat也可以從其伺服器開啟其SDK的診斷功能（App將其保持關閉）；開啟後，診斷會連同工作階段ID回報App向RevenueCat發出的請求進行得如何，例如時間、結果和錯誤代碼。在Android上，RevenueCat會將其隨機ID保存在Google的Block Store中；若你的手機設有螢幕鎖定，該ID會隨你Google帳號的備份進行端對端加密，讓新手機能保留你的訂閱。</p><p>我們使用這些資訊來確認你的存取權限並回復購買項目、防止詐欺，以及在RevenueCat的儀表板中查看購買總數和圖表，例如有多少試用轉為訂閱。這些資訊不會與你的身分連結，也不會用於廣告或追蹤。</p><p>當你瀏覽或搜尋Unsplash照片時，Unsplash會收到請求、你輸入的搜尋文字（若有輸入）、你的IP位址和一般網路資訊。選取圖片可能會觸發Unsplash要求的下載歸屬請求。載入所選的遠端圖片時，也可能發出照片請求。圖片和歸屬資訊會用於封面或視覺效果。最近的搜尋可能會保留在你的裝置本機。</p><p>當你從網址輸入時，Inscrybe會連線到檔案主機，該主機會看到所請求的位址、IP位址和一般連線資訊。該主機的隱私權做法適用。除非你信任該主機，否則請勿在下載網址中放入機密資料。</p><p>在Apple裝置上，由Apple提供系統語音、驗證、裝置整合、雲端服務和付款；在Android上則由Google提供，且Inscrybe僅使用無需連線即可運作的語音。在Android上，Google Play也會顯示其自己的評分提示（你在其中所寫的內容會傳送到Google Play），並依Google的條款檢查App是否從Google Play安裝。</p><p>供應商資訊：<a href="https://sentry.io/privacy/">Sentry隱私權</a>、<a href="https://www.revenuecat.com/privacy">RevenueCat隱私權</a>、<a href="https://www.apple.com/legal/privacy/">Apple隱私權</a>、<a href="https://policies.google.com/privacy">Google隱私權</a>和<a href="https://unsplash.com/privacy">Unsplash隱私權</a>。</p></section>
+<section id="contact-data" class="policy-section"><h2>6. 支援與法律請求</h2><p>如果你寫電子郵件到<a href="mailto:inscrybe@armandojimenez.dev">inscrybe@armandojimenez.dev</a>，我們會收到你的電子郵件地址、訊息和你傳送的任何附件。我們會用這些資料來回覆你、排解問題，以及處理隱私權或法律請求。請僅傳送必要的內容；除非有需要，請勿附上私人錄音或完整的資料庫。在請求處理期間，以及之後為了後續處理、安全性、法律義務或爭議而有合理需要時，我們可能會保留相關的往來信件。</p><p>在法律要求時、為處理詐欺或安全事件，或為保護合法權利，我們可能會揭露我們持有的資訊。業務轉讓仍須遵守適用的隱私權義務和通知規定。我們無法揭露我們並未持有的本機檔案。</p></section>
+<section id="retention" class="policy-section"><h2>7. 儲存、刪除與安全性</h2><p>你可以透過App的刪除和儲存空間控制項來控制本機資料庫和專案內容。「最近刪除」中的項目和本機復原備份，可能會保留到被清除或到期為止。快取檔案可以用「清除快取」移除。<strong>全部刪除</strong>會重置本機App資料和偏好設定，包括將當機報告的選擇恢復為預設值；它本身並不會刪除Sentry已收到的報告、RevenueCat持有的購買記錄、輸出到其他地方的拷貝，或存在於iCloud、你儲存的備份檔案或裝置備份中的每一份拷貝。</p><p>在Apple裝置上，請使用<strong>「設定」>「iCloud同步」</strong>及其雲端刪除選項來管理Inscrybe的同步資料，並使用Apple的儲存空間與備份設定來管理由Apple持有的拷貝。在Android上，請到你儲存備份檔案的位置刪除備份檔案。僅僅關閉同步、移除下載項目、解除安裝或刪除本機拷貝，可能會讓雲端或收件人的拷貝保持不變。繼續之前，請先檢視每一個刪除確認提示。</p><p>當機報告依循Sentry的保留設定和刪除機制。關於我們所控制的資訊，請聯絡我們；由於報告不帶有識別碼，要找到某一份報告可能需要提供當機發生時間和App版本等詳細資料。我們不承諾解除安裝會清除由供應商持有的記錄。</p><p>購買記錄依循RevenueCat以及商店（Apple或Google）的保留規定。App的隨機購買ID在「全部刪除」後仍會留在裝置上，讓你的購買項目仍可回復；刪除App會將其移除（在Android上，Google的Block Store可為新手機保留它，如第5節所述）。由於記錄不帶有姓名，當你向我們詢問某筆記錄或要求我們刪除它時，請附上Apple購買收據或Google Play訂單電子郵件中的訂單ID（以GPA.開頭）。</p><p>我們使用平台的安全性機制（Apple的沙盒和鑰匙圈，Android的App沙盒和Keystore），並對支援的網路服務使用安全連線。iCloud的安全性取決於你的Apple設定。沒有任何系統是完全安全或不會遺失資料的。請自行保留備份；對於你已無法取得的錄音或憑證，我們無法復原。</p></section>
+<section id="rights" class="policy-section"><h2>8. 你的選擇與隱私權</h2><p>視你居住的地區和適用的法律而定，你可能可以請求存取、更正、刪除、資料可攜或限制你的個人資訊；反對處理；撤回同意；以及向你的資料保護主管機關提出申訴。加州居民可能享有知悉、刪除、更正、限制敏感資訊的某些用途，以及選擇不被出售或分享的權利，且不受非法歧視。我們不會出售個人資訊，也不會為了跨情境行為廣告而分享個人資訊。</p><p>在資料保護法律要求具備法律依據時，我們處理資訊的目的是提供你所要求的功能、追求在營運和保護App以及回覆支援請求方面的相稱利益、遵守法律義務，或在須取得同意時，以同意為依據。設定或使用App並不免除法律所規定的同意要求。你可以隨時變更權限和當機報告分享設定。</p><p>請將請求傳送到<a href="mailto:inscrybe@armandojimenez.dev">inscrybe@armandojimenez.dev</a>。我們可能會要求提供為驗證和找出相關記錄而合理需要的資訊，並在適用的法定期限內回覆。僅存在本機的內容仍由你控制；Apple、Google和其他供應商可能需要處理有關其獨立控制的記錄的請求。</p></section>
+<section id="children" class="policy-section"><h2>9. 一般大眾與兒童</h2><p>Inscrybe是一般大眾適用的工具，並非特別針對未滿13歲的兒童。商店的內容分級並不表示每個輸入的檔案都適合兒童，也不表示家長同意規定不適用。家長和監護人應監督未成年人的內容、聆聽音量和隱私權設定。購買項目是透過Apple或Google Play進行，其「請求購買」和Google Family Link讓家長可以核准購買。</p><p>在需要家長同意的情況下，我們不會在未取得該同意時，明知而收集未滿13歲兒童的個人資訊。如果你認為有兒童提供了此類資訊，請聯絡<a href="mailto:inscrybe@armandojimenez.dev">inscrybe@armandojimenez.dev</a>，以便我們進行調查並採取法律要求的措施，包括在適當時進行刪除。當地法律也可能保護年紀較大的未成年人。</p></section>
+<section id="website" class="policy-section"><h2>10. 本網頁與國際處理</h2><p>本網頁託管於GitHub Pages。GitHub會收到一般網頁請求資訊，例如IP位址；請參閱<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub的隱私權聲明</a>。這些網頁會將淺色／深色偏好設定儲存在你瀏覽器的本機儲存空間中。我們不會在這些政策網頁中加入廣告追蹤器或分析資料功能。你開啟的連結有其各自的隱私權做法。</p><p>我們在波多黎各營運。Apple、Google、Sentry、RevenueCat、GitHub、Unsplash和我們的電子郵件供應商可能會在美國和其他國家或地區處理資訊。這些傳輸受其適用的合約保障措施和隱私權條款規範。若想了解由我們負責的傳輸資訊，請聯絡我們。</p></section>
+<section id="changes" class="policy-section"><h2>11. 更新與聯絡方式</h2><p>當功能、供應商或資料做法有變動時，我們會更新本政策。上方所示日期用以識別此版本。法律要求時，對於重大變更，我們會另行通知或請求同意。</p><div class="contact-card"><h3>Believe PR</h3><p>Armando Jimenez · 波多黎各</p><p>隱私權與支援：<a href="mailto:inscrybe@armandojimenez.dev">inscrybe@armandojimenez.dev</a></p></div></section></main></div></div>
+<footer class="policy-footer"><div class="container"><p>© 2026 Believe PR. 保留一切權利。</p></div></footer>
+<script src="../../js/policy-scripts.js"></script>
+<script>
+// The language menu and the links keep the chosen appearance
+(function() {
+ const appearance = function() { return document.documentElement.dataset.theme || 'light'; };
+ const menu = document.getElementById('policyLanguage');
+ menu.addEventListener('change', function() {
+  const q = new URLSearchParams(location.search);
+  q.delete('lang');
+  q.set('theme', appearance());
+  location.href = menu.value + '?' + q.toString() + location.hash;
+ });
+ document.querySelectorAll('.policy-content a[href$=".html"]').forEach(function(link) {
+  link.addEventListener('click', function() {
+   const target = new URL(link.href);
+   target.searchParams.set('theme', appearance());
+   link.href = target.href;
+  });
+ });
+})();
+</script>
+</body></html>
