@@ -63,7 +63,7 @@
             <div class="policy-meta">
                 <span class="meta-item">Last Updated: October 4, 2026</span>
                 <span class="meta-divider">&bull;</span>
-                <span class="meta-item">Effective Date: October 4, 2026</span>
+                <span class="meta-item">Effective Date: December 11, 2026</span>
             </div>
         </header>
 
@@ -77,7 +77,7 @@
                     <li><a href="#location">Location Data</a></li>
                     <li><a href="#data-storage">Data Storage & Security</a></li>
                     <li><a href="#data-sources">Public Data Sources</a></li>
-                    <li><a href="#subscriptions">Subscriptions</a></li>
+                    <li><a href="#premium">Premium (One-Time Purchase)</a></li>
                     <li><a href="#notifications">Notifications</a></li>
                     <li><a href="#your-rights">Your Privacy Rights</a></li>
                     <li><a href="#children">Children's Privacy</a></li>
@@ -122,11 +122,11 @@
                         <li><strong>Cached data:</strong> Weather and alert responses retrieved for your area are cached on your device so the App works quickly and offline.</li>
                     </ul>
 
-                    <h3>2.3 Subscription Information (RevenueCat)</h3>
-                    <p>If you purchase Mi Isla Premium, our payments provider RevenueCat processes:</p>
+                    <h3>2.3 Purchase Information (RevenueCat)</h3>
+                    <p>If you buy Mi Isla Premium, our payments provider RevenueCat processes:</p>
                     <ul>
                         <li><strong>Anonymous App User ID:</strong> A random identifier for managing your purchase. It is not linked to your name or identity.</li>
-                        <li><strong>Subscription Status:</strong> Whether you have an active premium entitlement, so premium features unlock.</li>
+                        <li><strong>Premium Status:</strong> Whether you own Mi Isla Premium, so the premium features open.</li>
                     </ul>
 
                     <h3>2.4 Information We Do NOT Collect</h3>
@@ -152,15 +152,10 @@
                         <li>Remember your municipio, units, language, and theme so the App feels like yours.</li>
                     </ul>
 
-                    <h3>3.2 The Daily Briefing ("El parte del día")</h3>
-                    <p>With Mi Isla Premium, the App's home screen can write a plain-language summary of your day on the island with AI. It is only created when you tap <strong>Generate the report</strong>, and it is saved on your device for the rest of the day.</p>
-                    <p>To write it, the App sends our AI gateway (a small service we run on Cloudflare) the context the summary needs: your municipio's name, the hour of the day, your language and units, and the day's readings the App already shows you (weather, air quality and Saharan dust, the sea and rivers, active alerts, tsunami status, and recent earthquakes). The gateway passes that request through OpenRouter to an AI model provider (currently a DeepSeek model) and returns the text. <strong>Nothing in the request identifies you:</strong> no name, account, precise location, or device identifier.</p>
-                    <p>Our gateway does not store the request or the summary. Like any web service, it sees your IP address while handling the request, and uses it only to limit abuse. OpenRouter and the model provider process the request under their own privacy policies. If you are not a premium reader, or never tap Generate the report, nothing is sent.</p>
-
-                    <h3>3.3 Subscription Management</h3>
+                    <h3>3.2 Mi Isla Premium</h3>
                     <ul>
-                        <li>Verify whether you have Mi Isla Premium so premium features (radar loop and history, extended hourly forecast, full marine swell breakdown, river history, multiple saved locations) unlock.</li>
-                        <li>Restore your purchase across your devices when you ask to.</li>
+                        <li>Verify whether you own Mi Isla Premium so the premium features (radar loop and history, extended hourly forecast, full marine swell breakdown, river history, multiple saved locations, premium widgets) open.</li>
+                        <li>Restore your purchase on your devices when you ask to.</li>
                     </ul>
                     <p>We do not use any information to build a profile of you, to advertise to you, or to track you across apps or websites. We cannot &mdash; we do not collect it.</p>
                 </section>
@@ -198,15 +193,13 @@
                     <ul>
                         <li>All requests to data sources use HTTPS encryption.</li>
                         <li>Some public services (for example the U.S. National Weather Service and NOAA) ask apps to identify themselves with a contact string. Mi Isla sends a descriptive identifier &mdash; the app name, version, and a contact email &mdash; that contains <strong>no information about you</strong>.</li>
-                        <li>We do not run our own analytics, logging, or tracking servers.</li>
-                        <li>The one server we do run is the AI gateway for the premium parte (section 3.2). It does not store or log the requests it handles.</li>
+                        <li>We do not run any servers that receive your data: no analytics, logging, or tracking.</li>
                     </ul>
 
                     <h3>5.3 Data Retention</h3>
                     <ul>
                         <li><strong>Local data:</strong> Stays on your device until you clear the App's cache or uninstall the App. We hold no server-side copy to retain.</li>
-                        <li><strong>Subscription data:</strong> Retained by RevenueCat and the app stores per their own retention policies.</li>
-                        <li><strong>The premium parte:</strong> Saved on your device for the day. Our AI gateway keeps no copy; OpenRouter and the AI model provider retain data per their own policies.</li>
+                        <li><strong>Purchase data:</strong> Retained by RevenueCat and the app stores per their own retention policies.</li>
                     </ul>
                 </section>
 
@@ -222,7 +215,7 @@
 
                     <h3>6.2 NOAA (radar, rivers, tsunami.gov)</h3>
                     <ul>
-                        <li><strong>Purpose:</strong> Radar images from the NWS San Juan radar (opengeo.ncep.noaa.gov), river flow forecasts from the National Water Model (water.noaa.gov), and tsunami status and messages (tsunami.gov).</li>
+                        <li><strong>Purpose:</strong> Radar images from the NWS San Juan radar (opengeo.ncep.noaa.gov), river flow forecasts from the National Water Model (water.noaa.gov), tsunami status and messages (tsunami.gov), and the latest weather reports from Puerto Rico's airports (aviationweather.gov), used to show the measured temperature near them. The airport request lists Puerto Rico's airports and carries <strong>no location</strong>; your device picks the nearest one itself.</li>
                         <li><strong>Privacy Policy:</strong> <a href="https://www.noaa.gov/protecting-your-privacy" target="_blank" rel="noopener">https://www.noaa.gov/protecting-your-privacy</a></li>
                     </ul>
 
@@ -246,58 +239,40 @@
 
                     <h3>6.6 RevenueCat (Payments)</h3>
                     <ul>
-                        <li><strong>Purpose:</strong> Subscription and in-app purchase management.</li>
-                        <li><strong>Data:</strong> Anonymous app user ID, purchase and subscription status.</li>
+                        <li><strong>Purpose:</strong> Managing the one-time Mi Isla Premium purchase.</li>
+                        <li><strong>Data:</strong> Anonymous app user ID and purchase status.</li>
                         <li><strong>Privacy Policy:</strong> <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">https://www.revenuecat.com/privacy</a></li>
                     </ul>
 
                     <h3>6.7 Apple App Store / Google Play</h3>
                     <ul>
-                        <li><strong>Purpose:</strong> App distribution and processing your subscription payment.</li>
+                        <li><strong>Purpose:</strong> App distribution and processing your Premium payment.</li>
                         <li><strong>Privacy Policies:</strong> <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy</a> &middot; <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy</a></li>
-                    </ul>
-
-                    <h3>6.8 AI services (premium parte)</h3>
-                    <ul>
-                        <li><strong>Purpose:</strong> Writing El parte del día for premium readers who tap Generate the report.</li>
-                        <li><strong>Data:</strong> Your municipio's name, the hour, your language and units, and the day's readings (see section 3.2). Never your identity, precise location, or a device identifier.</li>
-                        <li><strong>Path:</strong> Our AI gateway on Cloudflare, then OpenRouter, which routes the request to the AI model (currently a DeepSeek model).</li>
-                        <li><strong>Privacy Policies:</strong> <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a> &middot; <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener">OpenRouter</a></li>
                     </ul>
                 </section>
 
-                <section id="subscriptions" class="policy-section">
-                    <h2>7. Subscriptions</h2>
+                <section id="premium" class="policy-section">
+                    <h2>7. Premium (One-Time Purchase)</h2>
                     <h3>7.1 Mi Isla Premium</h3>
-                    <p>Mi Isla is free at its core. An optional Premium subscription unlocks extras such as the animated radar loop and history, the extended hourly forecast, the full marine swell breakdown, river history, and multiple saved locations.</p>
+                    <p>Mi Isla is free at its core. Mi Isla Premium is an optional one-time purchase that opens extras such as the animated radar loop and history, the extended hourly forecast, the full marine swell breakdown, river history, multiple saved locations, and premium widgets. It also supports the independent Puerto Rican developer who makes Mi Isla.</p>
 
-                    <h3>7.2 Subscription Details</h3>
+                    <h3>7.2 Purchase Details</h3>
                     <ul>
-                        <li><strong>Plans:</strong> Monthly, yearly, or a one-time lifetime purchase, as shown in the App.</li>
-                        <li><strong>Auto-Renewal:</strong> Monthly and yearly subscriptions auto-renew until cancelled.</li>
-                        <li><strong>Payment:</strong> Charged to your Apple ID or Google Play account.</li>
-                        <li><strong>Cancellation:</strong> Cancel anytime in your App Store or Play Store account settings.</li>
+                        <li><strong>One payment:</strong> Charged once to your Apple ID or Google Play account when you confirm the purchase.</li>
+                        <li><strong>No subscription:</strong> Premium does not renew and has no recurring charges.</li>
+                        <li><strong>Yours for good:</strong> It stays with the store account you buy it with.</li>
                     </ul>
 
-                    <h3>7.3 Managing Your Subscription</h3>
-                    <ul>
-                        <li><strong>iOS:</strong> Settings &rarr; [Your Name] &rarr; Subscriptions &rarr; Mi Isla</li>
-                        <li><strong>Android:</strong> Play Store &rarr; Subscriptions &rarr; Mi Isla</li>
-                    </ul>
-                    <p>Cancellation takes effect at the end of the current billing period.</p>
+                    <h3>7.3 Restoring Your Purchase</h3>
+                    <p>On a new or reset device signed in to the same store account, tap <strong>Restore purchases</strong> in the App's Settings or on the Premium screen.</p>
 
-                    <h3>7.4 Free Trial (If Offered)</h3>
-                    <ul>
-                        <li>The duration is clearly stated before you commit.</li>
-                        <li>The subscription price is charged when the trial ends unless you cancel first.</li>
-                        <li>Trial eligibility is one per Apple ID or Google account.</li>
-                    </ul>
-
-                    <h3>7.5 Refunds</h3>
+                    <h3>7.4 Refunds</h3>
                     <p>Purchases are generally non-refundable, but you may request a refund through the store:</p>
                     <ul>
                         <li><strong>Apple:</strong> <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a></li>
                         <li><strong>Google:</strong> <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play refund page</a></li>
+                        <li>No accounts or personal identification are collected.</li>
+                        <li>Parents can use device parental controls and disable in-app purchases.</li>
                     </ul>
                 </section>
 
@@ -350,7 +325,7 @@
                 <section id="international" class="policy-section">
                     <h2>11. International Users</h2>
                     <h3>11.1 Data Processing Location</h3>
-                    <p>Mi Isla is focused on Puerto Rico. The public weather services it queries, RevenueCat, and, for the premium parte, Cloudflare, OpenRouter, and the AI model provider may process requests on servers located in the United States or elsewhere. These requests contain only the area information and readings they need, never your identity.</p>
+                    <p>Mi Isla is focused on Puerto Rico. The public weather services it queries and RevenueCat may process requests on servers located in the United States or elsewhere. These requests contain only the area information they need, never your identity.</p>
 
                     <h3>11.2 Regional Compliance</h3>
                     <ul>
@@ -395,7 +370,7 @@
                     <p><strong>Legal Entity:</strong> Believe PR</p>
                     <p><strong>Developer:</strong> Armando Jimenez</p>
                     <p><strong>Last Updated:</strong> June 24, 2026</p>
-                    <p><strong>Effective Date:</strong> October 3, 2026</p>
+                    <p><strong>Effective Date:</strong> December 11, 2026</p>
                     <p><strong>Version:</strong> 1.0</p>
                 </div>
             </main>
